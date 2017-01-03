@@ -1,7 +1,7 @@
 
 ## Preconditions installation guide 
 
-- Download and install the latest lts version of [Nodejs](https://nodejs.org/en/)(6.9)
+- Download and install the latest LTS version of [Nodejs](https://nodejs.org/en/)(6.9).
 - Install and start [mongodb](https://www.mongodb.com/) or have accses to a mongodb database link.
 
 ## Webchat installation guide 
