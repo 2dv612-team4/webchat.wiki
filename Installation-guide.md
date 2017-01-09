@@ -10,7 +10,7 @@
 - Unzip downloaded file.
 - Open unziped folder in terminal. 
 - Enter `npm install` in terminal and press enter.
-- Type `MONGODB_URI=` ( your mongodb url ) in terminal folowed by `npm start`.
+- Type `MONGODB_URI=` ( your mongodb url ) in terminal followed by `npm start`.
   - Example: `MONGODB_URI=mongodb://localhost/WebChat npm start`.
   - If everything worked the server should print `Server started on 4000` and `db open` in the terminal. 
 - Open your browser and go to `http://localhost:4000/` where you can start chatting.
